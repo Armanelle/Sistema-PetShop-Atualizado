@@ -1,0 +1,228 @@
+/* ================================= */
+/* CONFIGURAÇÃO GERAL DA PÁGINA */
+/* ================================= */
+
+body{
+  background:#eef5ff;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size:18px;
+  margin:0;
+  padding:20px;
+}
+
+
+/* ================================= */
+/* TÍTULOS */
+/* ================================= */
+
+h1, h2{
+  background:#1976d2;
+  color:white;
+  text-align:center;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+/* ================================= */
+/* MENU */
+/* ================================= */
+
+ul.menu{
+  background:#0d47a1;
+  padding:15px;
+  list-style:none;
+  border-radius:5px;
+}
+
+ul.menu li{
+  display:inline;
+  margin-right:25px;
+}
+
+ul.menu li a{
+  color:#bbdefb;
+  text-decoration:none;
+  text-transform:uppercase;
+  font-weight:bold;
+  font-size:18px;
+}
+
+ul.menu li a:hover{
+  color:white;
+  border-bottom:2px solid white;
+}
+
+
+/* ================================= */
+/* FORMULÁRIO */
+/* ================================= */
+
+fieldset{
+  border:3px solid #1976d2;
+  border-radius:15px;
+  background:white;
+  padding:25px;
+  margin-top:20px;
+}
+
+legend{
+  font-weight:bold;
+  padding:0 10px;
+  color:#1976d2;
+}
+
+label{
+  font-weight:bold;
+}
+
+
+/* INPUTS */
+
+input[type="text"],
+input[type="date"],
+select{
+  width:98%;
+  padding:10px;
+  font-size:16px;
+  margin-top:5px;
+  margin-bottom:15px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+
+/* RADIO E CHECKBOX */
+
+input[type="radio"],
+input[type="checkbox"]{
+  margin-right:5px;
+  margin-left:10px;
+}
+
+
+/* BOTÕES */
+
+input[type="submit"],
+button{
+  padding:12px 20px;
+  background:#1976d2;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+input[type="submit"]:hover,
+button:hover{
+  background:#0d47a1;
+}
+
+
+/* ================================= */
+/* BANNER */
+/* ================================= */
+
+#banner{
+  width:70%;
+  height:auto;
+  border-radius:20px;
+  display:block;
+  margin:auto;
+  margin-bottom:20px;
+}
+
+
+/* ================================= */
+/* TABELA DE HORÁRIO */
+/* ================================= */
+
+table.tabela-horario{
+  margin:40px auto;
+  border-collapse:collapse;
+  width:70%;
+  font-family:Arial;
+  font-size:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+  background:white;
+}
+
+table.tabela-horario th{
+  background:#1976d2;
+  color:white;
+  padding:14px;
+}
+
+table.tabela-horario td{
+  padding:12px;
+  border:1px solid #ddd;
+  text-align:center;
+}
+
+table.tabela-horario tr:nth-child(even){
+  background:#e3f2fd;
+}
+
+
+/* ================================= */
+/* LISTA DE PETS */
+/* ================================= */
+
+#listaPets{
+  margin-top:20px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+#listaPets li{
+  padding:12px;
+  border-bottom:1px solid #ddd;
+}
+
+
+/* ================================= */
+/* COMPROVANTE */
+/* ================================= */
+
+.comprovante{
+  border:2px solid #1976d2;
+  padding:20px;
+  margin-top:20px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.titulo-comprovante{
+  color:#1976d2;
+}
+
+.botao-imprimir{
+  margin-top:15px;
+  padding:10px 20px;
+  background:#1976d2;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.botao-imprimir:hover{
+  background:#0d47a1;
+}
+
+
+/* ================================= */
+/* RODAPÉ */
+/* ================================= */
+
+#rodape{
+  text-align:center;
+  margin-top:30px;
+  font-size:14px;
+  color:#333;
+}

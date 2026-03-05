@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Cadastro de Pets</title>
+
+<link rel="stylesheet" href="css/estilo_petshop.css">
+
+</head>
+
+<body>
+
+<h2>Cadastro de Animais</h2>
+
+<form onsubmit="cadastrarPet(); return false;">
+
+<label>Nome do Animal</label>
+<input type="text" id="nome" required>
+
+<label>Espécie</label>
+
+<select id="especie">
+
+<option>Cachorro</option>
+<option>Gato</option>
+<option>Pássaro</option>
+<option>Coelho</option>
+<option>Hamster</option>
+<option>Tartaruga</option>
+<option>Peixe</option>
+<option>Outro</option>
+
+</select>
+
+<label>Sexo</label>
+
+<div>
+
+<input type="radio" name="sexo" value="Macho"> Macho
+<input type="radio" name="sexo" value="Fêmea"> Fêmea
+
+</div>
+
+<label>Serviços</label>
+
+<div>
+
+<input type="checkbox" class="serv" value="Banho"> Banho
+<input type="checkbox" class="serv" value="Tosa"> Tosa
+<input type="checkbox" class="serv" value="Consulta"> Consulta
+<input type="checkbox" class="serv" value="Vacinação"> Vacinação
+<input type="checkbox" class="serv" value="Hospedagem"> Hospedagem
+
+</div>
+
+<label>Data</label>
+<input type="date" id="data">
+
+<br><br>
+
+<button type="submit">Cadastrar Pet</button>
+
+</form>
+
+<script src="js/petshop.js"></script>
+
+</body>
+</html>
